@@ -1,7 +1,7 @@
 ---
 show: true
 width: 12
-date: 2026-03-01 00:01:00 +0100
+date: 2027-01-01 00:01:00 +0100
 ---
 
 <div class="p-4">
@@ -36,7 +36,7 @@ date: 2026-03-01 00:01:00 +0100
         <strong>Project acronym:</strong> PASSIF RAIL-AI<br>
         <strong>Budget:</strong> 77 k€<br>
         <strong>Role:</strong> Project coordinator<br>
-        <strong>Start:</strong> 2026
+        <strong>Start:</strong> 2027
     </p>
 
     <p>
