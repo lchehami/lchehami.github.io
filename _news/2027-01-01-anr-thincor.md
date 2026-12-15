@@ -1,7 +1,7 @@
 ---
 layout: news
 title: "New project funded by the French National Research Agency (ANR): THINCOR"
-date: 2026-02-01
+date: 2027-01-01
 ---
 I am pleased to announce that my project THINCOR has been funded by the French National Research Agency (ANR) in 2026 (85 k€), with me as coordinator.
 
