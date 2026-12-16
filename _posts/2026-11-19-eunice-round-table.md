@@ -15,7 +15,7 @@ date: 2026-11-19
     with journalist <strong>Théo Haberbusch</strong> (News Tank Mobilités).
   </p>
 
-  <div style="width:70%; height:320px; margin:20px auto; border-radius:12px; background:url('/assets/images/eunice-1.jpg') center/cover no-repeat;"></div>
+  <div style="width:70%; height:320px; margin:20px auto; border-radius:12px; background:url('/assets/images/eunice-1.jpg.JPG') center/cover no-repeat;"></div>
 
   <p>
     This round table gave a voice to high-school students from across Europe,
@@ -33,7 +33,7 @@ date: 2026-11-19
     <strong>Finland, Spain and France</strong> were invited to the congress.
   </p>
 
-  <div style="width:70%; height:320px; margin:20px auto; border-radius:12px; background:url('/assets/images/eunice-2.jpg') center/cover no-repeat;"></div>
+  <div style="width:70%; height:320px; margin:20px auto; border-radius:12px; background:url('/assets/images/eunice-2.jpg.JPG') center/cover no-repeat;"></div>
 
   <h3>Media Coverage</h3>
 
